@@ -69,7 +69,7 @@ def create_matrix(matrix,elements):
 '''
 # Determine logfile 
 if len(sys.argv) == 1:
-    print "Enter name of folder containing .dat files"
+    print("Enter name of folder containing .dat files")
     sys.exit(1)
 
 g09file = sys.argv[1]
